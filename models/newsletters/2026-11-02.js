@@ -59,7 +59,7 @@ module.exports = {
     },
     {
       title: `SLAM`,
-      img: `SLAM Post & Poster 2026-27.jpg`,
+      img: `SLAM_Post_&_Poster_2026_27.jpg`,
       body: [
         {
           tag: "h2",
@@ -73,7 +73,7 @@ module.exports = {
     },
   {
       title: `Office Hour Sign Ups`,
-      img: `Fall 2026 Office Hour Sign Ups.png`,
+      img: `Fall_2026_Office_Hour_Sign_Ups.png`,
       body: [
         {
           tag: "h2",
