@@ -9,8 +9,8 @@ module.exports = {
       text: "Good luck with midterms!",
     },
     {
-            tag: 'htmlString',
-            text: `If you are having trouble viewing this as an email or trouble seeing the images, click <a href='http://staylateandmake.ca/CarletonNewsletter/output/2026-11-02.html'>here</a> to view in browser.`
+    tag: 'htmlString',
+    text: `If you are having trouble viewing this as an email, please contact publications@ieeecarleton.ca.`,
     },
   ],
   articles: [  
