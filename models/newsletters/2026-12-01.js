@@ -24,7 +24,7 @@ module.exports = {
   body: [
     {
       tag: "h2",
-      text: `December 4, 7:00 - 9:00 PM - ME 4324`,
+      text: `December 3, 7:00 - 9:00 PM - ME 4324`,
     },
     {
       tag: "p",
