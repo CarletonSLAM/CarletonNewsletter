@@ -6,7 +6,7 @@ module.exports = {
     },
     {
       tag: "p",
-      text: "Good luck with midterms!",
+      text: "Happy holidays!",
     },
     {
     tag: 'htmlString',
@@ -28,7 +28,7 @@ module.exports = {
     },
     {
       tag: "p",
-      text: `Interesting in the research being done here at Carleton?`,
+      text: `Interested in the research being done here at Carleton?`,
     },
     {
       tag: "p",
@@ -37,10 +37,6 @@ module.exports = {
     {
       tag: "p",
       text: `Professors from various engineering disciplines including bio, locomotion, cyber, systems, automation, and more will be presenting there research. This is a great way to learn more about the research happening at Carleton and to connect with professors and peers.`,
-    },
-    {
-      tag: "p",
-      text: `Free pizza and drinks will be provided to all attendees.`,
     },
     {
       tag: "htmlString",
